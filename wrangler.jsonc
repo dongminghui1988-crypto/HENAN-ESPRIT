@@ -1,0 +1,22 @@
+{
+  "name": "website",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-03",
+  "build": { "command": "npm run build" },
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/api/*"]
+  },
+  "ratelimits": [
+    { "name": "QUOTE_LIMIT", "namespace_id": "20261203", "simple": { "limit": 5, "period": 60 } }
+  ],
+  "keep_vars": true,
+  "secrets": { "required": ["RESEND_API_KEY"] },
+  "vars": {
+    "INQUIRY_TO": "info@espritstec.com",
+    "MAIL_FROM": "quotes@espritstec.com"
+  }
+}
