@@ -3,7 +3,7 @@ import { cp, mkdir, rm } from 'node:fs/promises';
 const root = new URL('../', import.meta.url);
 const output = new URL('dist/', root);
 const staticPaths = [
-  '404.html', 'index.html', '_headers', '_astro', 'robots.txt',
+  '404.html', 'index.html', '_headers', '_redirects', '_astro', 'robots.txt',
   'sitemap.xml', 'sourcing.svg', 'assets', 'ar', 'en', 'es', 'fr', 'pt', 'ru', 'zh',
 ];
 
