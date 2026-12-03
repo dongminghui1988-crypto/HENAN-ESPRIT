@@ -27,26 +27,7 @@
   scroll-margin-top: 6rem;
 }
 
-.product-sources {
-  margin-block: .5rem;
-  padding-inline: .5rem;
+.photo-license-link {
+  margin: .75rem 0 0;
   font-size: .75rem;
-  line-height: 1.5;
-  overflow-wrap: anywhere;
-}
-
-.product-sources summary {
-  cursor: pointer;
-}
-
-.product-sources h3 {
-  font-size: inherit;
-}
-
-.product-sources ul {
-  padding-inline-start: 1em;
-}
-
-.product-sources a {
-  text-decoration: underline;
 }
