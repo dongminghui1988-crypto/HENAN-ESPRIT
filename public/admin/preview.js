@@ -1,0 +1,3 @@
+CMS.registerPreviewStyle('body{font-family:Arial,sans-serif;color:#173349;padding:24px;line-height:1.7}h1{font-size:34px}img{max-width:100%}small{color:#627582}',{raw:true});
+function preview({entry,widgetFor,getAsset}){var d=entry.get('data');return h('article',{},h('small',{},d.get('language')),h('h1',{},d.get('title')),d.get('image')?h('img',{src:getAsset(d.get('image')),alt:d.get('imageAlt')||''}):null,h('p',{},d.get('description')),widgetFor('body'),h('p',{},d.get('specifications')),h('p',{},d.get('applications')),h('p',{},d.get('solution')),h('p',{},d.get('verifiedResults')));}
+['blog','products','stories'].forEach(name=>CMS.registerPreviewTemplate(name,preview));

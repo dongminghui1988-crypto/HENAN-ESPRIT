@@ -1,0 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
+const root=path.resolve(process.argv[2]||'dist');let count=0;const failures=[];
+function walk(dir){for(const entry of fs.readdirSync(dir,{withFileTypes:true})){const file=path.join(dir,entry.name);if(entry.isDirectory())walk(file);else if(file.endsWith('.html')){count++;const html=fs.readFileSync(file,'utf8');for(const match of html.matchAll(/(?:href|src)="(\/[^"#?]*)/g)){const target=decodeURI(match[1]);const absolute=path.join(root,target);if(!fs.existsSync(absolute)&&!fs.existsSync(path.join(absolute,'index.html')))failures.push(file+': '+target);}if(file.includes(path.sep+'ar'+path.sep)&&!html.includes('dir="rtl"'))failures.push('Missing Arabic RTL: '+file);if(/\bundefined\b|\[object Object\]/.test(html))failures.push('Invalid rendered content: '+file);}}}
+walk(root);if(failures.length){console.error(failures.join('\n'));process.exit(1)}console.log(`Validated ${count} HTML files: internal links, assets, RTL and rendered values.`);

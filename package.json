@@ -1,0 +1,19 @@
+{
+  "name": "esprits-tec",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1",
+    "build": "node --test tests/*.test.mjs && node scripts/cms-config.mjs && astro build && node scripts/check.mjs",
+    "preview": "astro preview --host 127.0.0.1",
+    "deploy": "npm run build && wrangler deploy",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "astro": "^5.16.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.0",
+    "wrangler": "^4.50.0"
+  }
+}
