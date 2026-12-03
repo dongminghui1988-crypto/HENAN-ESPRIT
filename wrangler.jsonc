@@ -14,7 +14,6 @@
     { "name": "QUOTE_LIMIT", "namespace_id": "20261203", "simple": { "limit": 5, "period": 60 } }
   ],
   "keep_vars": true,
-  "secrets": { "required": ["RESEND_API_KEY"] },
   "vars": {
     "INQUIRY_TO": "info@espritstec.com",
     "MAIL_FROM": "quotes@espritstec.com"
