@@ -1,0 +1,6 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {inquiry} from '../worker/index.mjs';
+const env={SITE_ORIGIN:'https://www.espritstec.com',INQUIRIES_ENABLED:'true',TURNSTILE_SECRET_KEY:'test',INQUIRY_TO:'info@espritstec.com',MAIL_PROVIDER:'formspree',FORMSPREE_ENDPOINT:'https://formspree.io/f/testid'};
+const body={name:'Test',company:'Test',email:'test@example.com',country:'Spain',phone:'123',product:'Test',specifications:'Test',quantity:'1',requirements:'Test',services:['Quality Inspection'],consent:true,token:'test'};
+const req=()=>new Request(env.SITE_ORIGIN+'/api/inquiry',{method:'POST',headers:{Origin:env.SITE_ORIGIN,'Content-Type':'application/json'},body:JSON.stringify(body)});
+test('Formspree requires provider acknowledgment',async()=>{for(const ok of [true,false]){let mailed=false;const r=await inquiry(req(),env,async(url,opts)=>{if(url.includes('siteverify'))return Response.json({success:true,hostname:'www.espritstec.com',action:'inquiry'});mailed=true;assert.equal(url,env.FORMSPREE_ENDPOINT);assert.equal(JSON.parse(opts.body).email,body.email);return Response.json({ok})});assert.ok(mailed);assert.equal(r.status,ok?200:502)}});
+test('Formspree endpoint cannot be arbitrary URL',async()=>assert.equal((await inquiry(req(),{...env,FORMSPREE_ENDPOINT:'https://attacker.example/'})).status,503));

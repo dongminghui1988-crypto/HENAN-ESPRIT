@@ -1,0 +1,2 @@
+export const routes=['','about','services','factory-audit','quality-inspection','portfolio','success-stories','how-it-works','blog','contact','quote','product-sourcing','cost-optimization','order-management','logistics-export','purchasing-agent','privacy','terms'];
+export const serviceRoutes=['product-sourcing','factory-audit','quality-inspection','cost-optimization','order-management','logistics-export','purchasing-agent'];

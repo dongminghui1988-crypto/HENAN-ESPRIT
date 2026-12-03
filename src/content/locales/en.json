@@ -1,0 +1,169 @@
+{
+  "name": "English",
+  "nav": [
+    "Home",
+    "About Us",
+    "Sourcing Services",
+    "Factory Audit",
+    "Quality Inspection",
+    "Product Portfolio",
+    "Success Stories",
+    "How It Works",
+    "Blog",
+    "Contact Us",
+    "Request a Quote"
+  ],
+  "hero": "Source Smarter. Grow Globally.",
+  "sub": "We help businesses worldwide source reliable products from China, reduce procurement costs, manage quality and simplify international trade.",
+  "slogan": "Your Trusted Sourcing Partner in China.",
+  "secondary": "Your Needs. Our Expertise. Better Sourcing.",
+  "services": [
+    "Product Sourcing",
+    "Factory Audit",
+    "Quality Inspection",
+    "Cost Optimization",
+    "Order Management",
+    "Logistics and Export Support",
+    "Long-Term Purchasing Agent"
+  ],
+  "desc": [
+    "Supplier research, quotation comparison, technical communication, sample coordination and supplier selection.",
+    "Supplier qualification, factory verification, production capacity, equipment and quality management review.",
+    "Pre-production, during-production and pre-shipment checks, quantity and packaging verification, and inspection reporting. Commercial inspection does not replace accredited testing or certification.",
+    "Supplier comparison, commercial negotiation, alternative sourcing, packaging optimization and logistics cost analysis. Savings depend on the project.",
+    "Purchase order coordination, production monitoring, schedule tracking and supplier communication.",
+    "Shipment coordination, multi-supplier consolidation, export documentation and international logistics support.",
+    "Your Purchasing Office in China — Without the Cost of Establishing Your Own Local Team."
+  ],
+  "why": "A clearer path from requirements to delivery",
+  "benefits": [
+    "Reliable supplier selection",
+    "Flexible sourcing solutions",
+    "Quality assurance",
+    "Reduced procurement risks"
+  ],
+  "steps": [
+    "Submit requirements",
+    "Research and screen suppliers",
+    "Compare quotations and negotiate",
+    "Verify suppliers and confirm samples",
+    "Confirm orders and monitor production",
+    "Inspect quality",
+    "Coordinate shipment and delivery",
+    "After-sales support"
+  ],
+  "portfolio": "Sourcing experience across industries",
+  "products": [
+    "Crane and Hoist Spare Parts",
+    "Crane Brakes",
+    "Industrial Brakes",
+    "Wind Turbine Brakes",
+    "EPS Modular Houses",
+    "Pedestal Fans",
+    "Ceiling Fans",
+    "Tower Fans",
+    "PP Woven Valve Bags",
+    "Customized Sourcing"
+  ],
+  "scope": "Can't find the product you are looking for? Send us your requirements. We can help you source a wide range of products from China.",
+  "spec": "Specifications, applications and availability are confirmed against your requirements. Send drawings, standards and intended use for supplier evaluation.",
+  "cases": "Approved project stories will be added here. Customer details and results are published only with verification and permission.",
+  "faq": "Frequently asked questions",
+  "questions": [
+    "Can you source products outside this portfolio?",
+    "Do you guarantee a fixed cost saving?",
+    "Are inspection services certification?"
+  ],
+  "answers": [
+    "Yes. Send your specifications and we will assess supplier availability and project feasibility.",
+    "No. We compare suppliers, terms and total procurement costs for your project.",
+    "No. Commercial inspections are distinct from accredited laboratory testing and certification."
+  ],
+  "guides": "Practical sourcing guides",
+  "articles": [
+    "How to Find Reliable Suppliers in China",
+    "How to Reduce Procurement Costs",
+    "Factory Audit vs. Quality Inspection",
+    "How to Verify a Chinese Supplier",
+    "Importing from China as a Small Business",
+    "Consolidating Multiple Supplier Orders",
+    "Industrial Equipment Sourcing Risks",
+    "A Local Purchasing Representative in China"
+  ],
+  "guideBody": [
+    "Define product specifications, quantity and acceptance criteria before requesting comparable quotations. Verify the supplier's legal identity and production capability; confirm samples before a purchase order.",
+    "Compare the total landed cost, including packaging, inspection and logistics. Discuss alternatives without compromising required performance. Confirm scope and payment terms in writing.",
+    "A factory audit reviews supplier capability and management. Product inspection checks an order against agreed criteria. Neither substitutes for accredited testing when required.",
+    "Check registration details, contracting entity and payment beneficiary. Review capacity and request relevant documents. Independent factory verification can help resolve inconsistencies.",
+    "Document your specifications and destination requirements. Check applicable import duties and product compliance with qualified advisers. Agree samples, payment, inspection and shipping responsibilities before ordering.",
+    "Align supplier readiness dates, packaging and shipment documents. Agree warehouse handling and inspection responsibilities. Consolidation can affect delivery timing and damage risk.",
+    "Confirm technical compatibility, safety requirements, spare parts and service arrangements. Agree acceptance checks and documentation before production. Obtain specialist testing where required.",
+    "A local representative can coordinate supplier communication, samples, production updates and inspection. Define the service scope, reporting cadence and approval responsibilities in writing."
+  ],
+  "fields": [
+    "Full name",
+    "Company name",
+    "Country",
+    "Email address",
+    "WhatsApp or phone",
+    "Required services",
+    "Product name or model",
+    "Quantity",
+    "Technical specifications",
+    "Target price (USD, optional)",
+    "Destination country or port",
+    "Expected delivery time",
+    "Additional requirements"
+  ],
+  "formNote": "Prepare an email in your email app. Review it and send it yourself. Nothing is submitted by this website. Attach PDF, Excel, Word, photos or drawings to that email.",
+  "send": "Prepare inquiry email",
+  "consent": "I agree to the privacy policy and to being contacted about this inquiry.",
+  "privacy": "Privacy policy",
+  "terms": "Terms of service",
+  "privacyText": "This website sends inquiry data through Cloudflare and our form/email provider (Formspree or Resend) to our business mailbox. We use it to evaluate and respond to your request. We do not publish inquiries or store them in GitHub. Turnstile processes challenge information to prevent abuse. Hosting, security and email providers may process logs and messages under their own policies. Send attachments by email; avoid sensitive third-party information. Contact info@espritstec.com to request access, correction or deletion. No analytics cookies are added by this application.",
+  "termsText": "Website content provides general information. Product availability, prices, scope, acceptance criteria, fees and delivery terms require written agreement. No fixed savings or delivery outcomes are guaranteed. Commercial inspections do not constitute accredited certification. Mandatory applicable rights remain unaffected.",
+  "read": "Read guide",
+  "details": "Explore service",
+  "contact": "Tell us what you need. We’ll help you move forward.",
+  "about": "ESPRITS TEC is a China-based sourcing and procurement service provider supporting small and medium-sized businesses worldwide. We coordinate supplier selection, purchasing, quality checks and international trade support.",
+  "seoTitle": "",
+  "seoDescription": "",
+  "keywords": [],
+  "serviceSeo": [
+    {
+      "title": "",
+      "description": "",
+      "keywords": []
+    },
+    {
+      "title": "",
+      "description": "",
+      "keywords": []
+    },
+    {
+      "title": "",
+      "description": "",
+      "keywords": []
+    },
+    {
+      "title": "",
+      "description": "",
+      "keywords": []
+    },
+    {
+      "title": "",
+      "description": "",
+      "keywords": []
+    },
+    {
+      "title": "",
+      "description": "",
+      "keywords": []
+    },
+    {
+      "title": "",
+      "description": "",
+      "keywords": []
+    }
+  ]
+}

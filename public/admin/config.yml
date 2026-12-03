@@ -1,0 +1,1815 @@
+{
+  "backend": {
+    "name": "github",
+    "repo": "dongminghui1988-crypto/HENAN-ESPRIT",
+    "branch": "main",
+    "base_url": "https://www.espritstec.com",
+    "auth_endpoint": "oauth/auth",
+    "auth_scope": "public_repo"
+  },
+  "locale": "zh_Hans",
+  "site_url": "https://www.espritstec.com",
+  "display_url": "https://www.espritstec.com",
+  "publish_mode": "editorial_workflow",
+  "media_folder": "public/uploads",
+  "public_folder": "/uploads",
+  "collections": [
+    {
+      "name": "settings",
+      "label": "网站设置",
+      "files": [
+        {
+          "name": "company",
+          "label": "联系方式与公司资料",
+          "file": "src/content/company.json",
+          "fields": [
+            {
+              "name": "brand",
+              "label": "brand",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "site",
+              "label": "site",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "email",
+              "label": "企业邮箱",
+              "widget": "string",
+              "required": false
+            },
+            {
+              "name": "whatsapp",
+              "label": "WhatsApp（国际区号数字）",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "legalName",
+              "label": "公司法定名称",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "registration",
+              "label": "注册信息",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "address",
+              "label": "地址",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "experience",
+              "label": "experience",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "references",
+              "label": "references",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "projectPhotos",
+              "label": "projectPhotos",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "inspectionReports",
+              "label": "inspectionReports",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            }
+          ]
+        },
+        {
+          "name": "en",
+          "label": "English：首页 / 公司 / 服务 / SEO",
+          "file": "src/content/locales/en.json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "name",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "nav",
+              "label": "导航（请保留顺序）",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "hero",
+              "label": "首页标题",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "sub",
+              "label": "首页简介",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "slogan",
+              "label": "品牌标语",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "secondary",
+              "label": "secondary",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "services",
+              "label": "服务名称（顺序对应路由）",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "desc",
+              "label": "服务说明（顺序对应路由）",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "why",
+              "label": "why",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "benefits",
+              "label": "benefits",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "steps",
+              "label": "steps",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "portfolio",
+              "label": "portfolio",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "products",
+              "label": "products",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "scope",
+              "label": "scope",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "spec",
+              "label": "spec",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "cases",
+              "label": "cases",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "faq",
+              "label": "faq",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "questions",
+              "label": "questions",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "answers",
+              "label": "answers",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "guides",
+              "label": "guides",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "articles",
+              "label": "articles",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "guideBody",
+              "label": "guideBody",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "fields",
+              "label": "fields",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "formNote",
+              "label": "formNote",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "send",
+              "label": "send",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "consent",
+              "label": "consent",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "privacy",
+              "label": "privacy",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "terms",
+              "label": "terms",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "privacyText",
+              "label": "privacyText",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "termsText",
+              "label": "termsText",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "read",
+              "label": "read",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "details",
+              "label": "details",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "contact",
+              "label": "contact",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "about",
+              "label": "公司介绍",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "seoTitle",
+              "label": "seoTitle",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "seoDescription",
+              "label": "seoDescription",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "keywords",
+              "label": "keywords",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "serviceSeo",
+              "label": "各服务独立 SEO（按服务顺序）",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "SEO 标题",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "description",
+                  "label": "SEO 描述",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "keywords",
+                  "label": "关键词",
+                  "widget": "list",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "fr",
+          "label": "Français：首页 / 公司 / 服务 / SEO",
+          "file": "src/content/locales/fr.json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "name",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "nav",
+              "label": "导航（请保留顺序）",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "hero",
+              "label": "首页标题",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "sub",
+              "label": "首页简介",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "slogan",
+              "label": "品牌标语",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "secondary",
+              "label": "secondary",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "services",
+              "label": "服务名称（顺序对应路由）",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "desc",
+              "label": "服务说明（顺序对应路由）",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "why",
+              "label": "why",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "benefits",
+              "label": "benefits",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "steps",
+              "label": "steps",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "scope",
+              "label": "scope",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "contact",
+              "label": "contact",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "about",
+              "label": "公司介绍",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "seoTitle",
+              "label": "seoTitle",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "seoDescription",
+              "label": "seoDescription",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "keywords",
+              "label": "keywords",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "privacyText",
+              "label": "隐私政策",
+              "widget": "text"
+            },
+            {
+              "name": "serviceSeo",
+              "label": "各服务独立 SEO（按服务顺序）",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "SEO 标题",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "description",
+                  "label": "SEO 描述",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "keywords",
+                  "label": "关键词",
+                  "widget": "list",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "es",
+          "label": "Español：首页 / 公司 / 服务 / SEO",
+          "file": "src/content/locales/es.json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "name",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "nav",
+              "label": "导航（请保留顺序）",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "hero",
+              "label": "首页标题",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "sub",
+              "label": "首页简介",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "slogan",
+              "label": "品牌标语",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "secondary",
+              "label": "secondary",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "services",
+              "label": "服务名称（顺序对应路由）",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "desc",
+              "label": "服务说明（顺序对应路由）",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "why",
+              "label": "why",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "benefits",
+              "label": "benefits",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "steps",
+              "label": "steps",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "scope",
+              "label": "scope",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "contact",
+              "label": "contact",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "about",
+              "label": "公司介绍",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "seoTitle",
+              "label": "seoTitle",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "seoDescription",
+              "label": "seoDescription",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "keywords",
+              "label": "keywords",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "privacyText",
+              "label": "隐私政策",
+              "widget": "text"
+            },
+            {
+              "name": "serviceSeo",
+              "label": "各服务独立 SEO（按服务顺序）",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "SEO 标题",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "description",
+                  "label": "SEO 描述",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "keywords",
+                  "label": "关键词",
+                  "widget": "list",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "pt",
+          "label": "Português：首页 / 公司 / 服务 / SEO",
+          "file": "src/content/locales/pt.json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "name",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "nav",
+              "label": "导航（请保留顺序）",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "hero",
+              "label": "首页标题",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "sub",
+              "label": "首页简介",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "slogan",
+              "label": "品牌标语",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "secondary",
+              "label": "secondary",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "services",
+              "label": "服务名称（顺序对应路由）",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "desc",
+              "label": "服务说明（顺序对应路由）",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "why",
+              "label": "why",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "benefits",
+              "label": "benefits",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "steps",
+              "label": "steps",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "scope",
+              "label": "scope",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "contact",
+              "label": "contact",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "about",
+              "label": "公司介绍",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "seoTitle",
+              "label": "seoTitle",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "seoDescription",
+              "label": "seoDescription",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "keywords",
+              "label": "keywords",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "privacyText",
+              "label": "隐私政策",
+              "widget": "text"
+            },
+            {
+              "name": "serviceSeo",
+              "label": "各服务独立 SEO（按服务顺序）",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "SEO 标题",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "description",
+                  "label": "SEO 描述",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "keywords",
+                  "label": "关键词",
+                  "widget": "list",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ru",
+          "label": "Русский：首页 / 公司 / 服务 / SEO",
+          "file": "src/content/locales/ru.json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "name",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "nav",
+              "label": "导航（请保留顺序）",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "hero",
+              "label": "首页标题",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "sub",
+              "label": "首页简介",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "slogan",
+              "label": "品牌标语",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "secondary",
+              "label": "secondary",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "services",
+              "label": "服务名称（顺序对应路由）",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "desc",
+              "label": "服务说明（顺序对应路由）",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "why",
+              "label": "why",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "benefits",
+              "label": "benefits",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "steps",
+              "label": "steps",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "scope",
+              "label": "scope",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "contact",
+              "label": "contact",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "about",
+              "label": "公司介绍",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "seoTitle",
+              "label": "seoTitle",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "seoDescription",
+              "label": "seoDescription",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "keywords",
+              "label": "keywords",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "privacyText",
+              "label": "隐私政策",
+              "widget": "text"
+            },
+            {
+              "name": "serviceSeo",
+              "label": "各服务独立 SEO（按服务顺序）",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "SEO 标题",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "description",
+                  "label": "SEO 描述",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "keywords",
+                  "label": "关键词",
+                  "widget": "list",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "ar",
+          "label": "العربية：首页 / 公司 / 服务 / SEO",
+          "file": "src/content/locales/ar.json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "name",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "nav",
+              "label": "导航（请保留顺序）",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "hero",
+              "label": "首页标题",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "sub",
+              "label": "首页简介",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "slogan",
+              "label": "品牌标语",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "secondary",
+              "label": "secondary",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "services",
+              "label": "服务名称（顺序对应路由）",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "desc",
+              "label": "服务说明（顺序对应路由）",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "why",
+              "label": "why",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "benefits",
+              "label": "benefits",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "steps",
+              "label": "steps",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "scope",
+              "label": "scope",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "contact",
+              "label": "contact",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "about",
+              "label": "公司介绍",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "seoTitle",
+              "label": "seoTitle",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "seoDescription",
+              "label": "seoDescription",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "keywords",
+              "label": "keywords",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "privacyText",
+              "label": "隐私政策",
+              "widget": "text"
+            },
+            {
+              "name": "serviceSeo",
+              "label": "各服务独立 SEO（按服务顺序）",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "SEO 标题",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "description",
+                  "label": "SEO 描述",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "keywords",
+                  "label": "关键词",
+                  "widget": "list",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "zh",
+          "label": "中文：首页 / 公司 / 服务 / SEO",
+          "file": "src/content/locales/zh.json",
+          "fields": [
+            {
+              "name": "name",
+              "label": "name",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "nav",
+              "label": "导航（请保留顺序）",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "hero",
+              "label": "首页标题",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "sub",
+              "label": "首页简介",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "slogan",
+              "label": "品牌标语",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "secondary",
+              "label": "secondary",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "services",
+              "label": "服务名称（顺序对应路由）",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "desc",
+              "label": "服务说明（顺序对应路由）",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "why",
+              "label": "why",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "benefits",
+              "label": "benefits",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "steps",
+              "label": "steps",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "scope",
+              "label": "scope",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "contact",
+              "label": "contact",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "about",
+              "label": "公司介绍",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "seoTitle",
+              "label": "seoTitle",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "seoDescription",
+              "label": "seoDescription",
+              "widget": "text",
+              "required": false
+            },
+            {
+              "name": "keywords",
+              "label": "keywords",
+              "widget": "list",
+              "required": false,
+              "field": {
+                "label": "内容",
+                "name": "value",
+                "widget": "text"
+              }
+            },
+            {
+              "name": "privacyText",
+              "label": "隐私政策",
+              "widget": "text"
+            },
+            {
+              "name": "serviceSeo",
+              "label": "各服务独立 SEO（按服务顺序）",
+              "widget": "list",
+              "fields": [
+                {
+                  "name": "title",
+                  "label": "SEO 标题",
+                  "widget": "string",
+                  "required": false
+                },
+                {
+                  "name": "description",
+                  "label": "SEO 描述",
+                  "widget": "text",
+                  "required": false
+                },
+                {
+                  "name": "keywords",
+                  "label": "关键词",
+                  "widget": "list",
+                  "required": false
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "products",
+      "label": "产品管理",
+      "folder": "src/content/products",
+      "create": true,
+      "delete": true,
+      "format": "json",
+      "extension": "json",
+      "slug": "{{language}}-{{slug}}",
+      "identifier_field": "title",
+      "summary": "{{language}} · {{title}}",
+      "fields": [
+        {
+          "name": "language",
+          "label": "语言",
+          "widget": "select",
+          "options": [
+            "en",
+            "fr",
+            "es",
+            "pt",
+            "ru",
+            "ar",
+            "zh"
+          ]
+        },
+        {
+          "name": "slug",
+          "label": "URL 标识（发布后勿改）",
+          "widget": "string",
+          "pattern": [
+            "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "仅小写字母、数字和短横线"
+          ]
+        },
+        {
+          "name": "title",
+          "label": "标题",
+          "widget": "string"
+        },
+        {
+          "name": "published",
+          "label": "公开发布",
+          "widget": "boolean",
+          "default": false
+        },
+        {
+          "name": "seoTitle",
+          "label": "SEO 标题",
+          "widget": "string",
+          "required": false
+        },
+        {
+          "name": "seoDescription",
+          "label": "SEO 描述",
+          "widget": "text",
+          "required": false
+        },
+        {
+          "name": "keywords",
+          "label": "关键词",
+          "widget": "list",
+          "required": false
+        },
+        {
+          "name": "image",
+          "label": "图片",
+          "widget": "image",
+          "required": false
+        },
+        {
+          "name": "imageAlt",
+          "label": "图片说明",
+          "widget": "string",
+          "required": false
+        },
+        {
+          "name": "category",
+          "label": "分类",
+          "widget": "select",
+          "options": [
+            "Crane Spare Parts",
+            "Industrial Brakes",
+            "Wind Turbine Brakes and Components",
+            "EPS Modular Dome Houses",
+            "Stand Fans",
+            "Ceiling Fans",
+            "Tower Fans",
+            "PP Valve Bags",
+            "Other Customized Sourcing Products"
+          ]
+        },
+        {
+          "name": "description",
+          "label": "产品说明",
+          "widget": "text"
+        },
+        {
+          "name": "specifications",
+          "label": "specifications",
+          "widget": "text",
+          "required": false
+        },
+        {
+          "name": "applications",
+          "label": "applications",
+          "widget": "text",
+          "required": false
+        },
+        {
+          "name": "experience",
+          "label": "experience",
+          "widget": "text",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "blog",
+      "label": "Blog 文章",
+      "folder": "src/content/blog",
+      "create": true,
+      "delete": true,
+      "format": "frontmatter",
+      "extension": "md",
+      "slug": "{{language}}-{{slug}}",
+      "identifier_field": "title",
+      "summary": "{{language}} · {{title}}",
+      "fields": [
+        {
+          "name": "language",
+          "label": "语言",
+          "widget": "select",
+          "options": [
+            "en",
+            "fr",
+            "es",
+            "pt",
+            "ru",
+            "ar",
+            "zh"
+          ]
+        },
+        {
+          "name": "slug",
+          "label": "URL 标识（发布后勿改）",
+          "widget": "string",
+          "pattern": [
+            "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "仅小写字母、数字和短横线"
+          ]
+        },
+        {
+          "name": "title",
+          "label": "标题",
+          "widget": "string"
+        },
+        {
+          "name": "published",
+          "label": "公开发布",
+          "widget": "boolean",
+          "default": false
+        },
+        {
+          "name": "seoTitle",
+          "label": "SEO 标题",
+          "widget": "string",
+          "required": false
+        },
+        {
+          "name": "seoDescription",
+          "label": "SEO 描述",
+          "widget": "text",
+          "required": false
+        },
+        {
+          "name": "keywords",
+          "label": "关键词",
+          "widget": "list",
+          "required": false
+        },
+        {
+          "name": "image",
+          "label": "图片",
+          "widget": "image",
+          "required": false
+        },
+        {
+          "name": "imageAlt",
+          "label": "图片说明",
+          "widget": "string",
+          "required": false
+        },
+        {
+          "name": "translationKey",
+          "label": "跨语言文章关联标识",
+          "widget": "string",
+          "required": false
+        },
+        {
+          "name": "author",
+          "label": "作者",
+          "widget": "string"
+        },
+        {
+          "name": "date",
+          "label": "发布日期",
+          "widget": "datetime"
+        },
+        {
+          "name": "category",
+          "label": "分类",
+          "widget": "select",
+          "options": [
+            "China Sourcing Guide",
+            "Procurement Case Studies",
+            "Factory Audit",
+            "Quality Inspection",
+            "Industrial Equipment",
+            "Renewable Energy",
+            "Modular Housing",
+            "Consumer Products",
+            "International Logistics"
+          ]
+        },
+        {
+          "name": "tags",
+          "label": "标签",
+          "widget": "list",
+          "required": false
+        },
+        {
+          "name": "description",
+          "label": "摘要",
+          "widget": "text"
+        },
+        {
+          "name": "body",
+          "label": "正文",
+          "widget": "markdown"
+        }
+      ]
+    },
+    {
+      "name": "stories",
+      "label": "成功采购案例",
+      "folder": "src/content/stories",
+      "create": true,
+      "delete": true,
+      "format": "json",
+      "extension": "json",
+      "slug": "{{language}}-{{slug}}",
+      "identifier_field": "title",
+      "summary": "{{language}} · {{title}}",
+      "fields": [
+        {
+          "name": "language",
+          "label": "语言",
+          "widget": "select",
+          "options": [
+            "en",
+            "fr",
+            "es",
+            "pt",
+            "ru",
+            "ar",
+            "zh"
+          ]
+        },
+        {
+          "name": "slug",
+          "label": "URL 标识（发布后勿改）",
+          "widget": "string",
+          "pattern": [
+            "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+            "仅小写字母、数字和短横线"
+          ]
+        },
+        {
+          "name": "title",
+          "label": "标题",
+          "widget": "string"
+        },
+        {
+          "name": "published",
+          "label": "公开发布",
+          "widget": "boolean",
+          "default": false
+        },
+        {
+          "name": "seoTitle",
+          "label": "SEO 标题",
+          "widget": "string",
+          "required": false
+        },
+        {
+          "name": "seoDescription",
+          "label": "SEO 描述",
+          "widget": "text",
+          "required": false
+        },
+        {
+          "name": "keywords",
+          "label": "关键词",
+          "widget": "list",
+          "required": false
+        },
+        {
+          "name": "image",
+          "label": "图片",
+          "widget": "image",
+          "required": false
+        },
+        {
+          "name": "imageAlt",
+          "label": "图片说明",
+          "widget": "string",
+          "required": false
+        },
+        {
+          "name": "verified",
+          "label": "已核实并获客户授权",
+          "widget": "boolean",
+          "default": false
+        },
+        {
+          "name": "category",
+          "label": "category",
+          "widget": "text",
+          "required": false
+        },
+        {
+          "name": "country",
+          "label": "country",
+          "widget": "text",
+          "required": false
+        },
+        {
+          "name": "requirements",
+          "label": "requirements",
+          "widget": "text",
+          "required": false
+        },
+        {
+          "name": "challenges",
+          "label": "challenges",
+          "widget": "text",
+          "required": false
+        },
+        {
+          "name": "solution",
+          "label": "solution",
+          "widget": "text",
+          "required": false
+        },
+        {
+          "name": "qualityControl",
+          "label": "qualityControl",
+          "widget": "text",
+          "required": false
+        },
+        {
+          "name": "delivery",
+          "label": "delivery",
+          "widget": "text",
+          "required": false
+        },
+        {
+          "name": "verifiedResults",
+          "label": "verifiedResults",
+          "widget": "text",
+          "required": false
+        }
+      ]
+    }
+  ]
+}

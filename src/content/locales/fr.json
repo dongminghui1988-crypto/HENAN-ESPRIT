@@ -1,0 +1,99 @@
+{
+  "name": "Français",
+  "nav": [
+    "Accueil",
+    "À propos",
+    "Services d’achat",
+    "Audit d’usine",
+    "Inspection qualité",
+    "Produits",
+    "Projets",
+    "Notre méthode",
+    "Guides",
+    "Contact",
+    "Demander un devis"
+  ],
+  "hero": "Achetez mieux. Développez-vous à l’international.",
+  "sub": "Nous aidons les entreprises à trouver des produits fiables en Chine, maîtriser les coûts, gérer la qualité et simplifier les échanges.",
+  "slogan": "Votre partenaire de confiance pour vos achats en Chine.",
+  "secondary": "Vos besoins. Notre expertise. De meilleurs achats.",
+  "services": [
+    "Recherche de produits",
+    "Audit d’usine",
+    "Inspection qualité",
+    "Optimisation des coûts",
+    "Suivi des commandes",
+    "Logistique et export",
+    "Représentant d’achat permanent"
+  ],
+  "desc": [
+    "Recherche de fournisseurs, comparaison des offres, échanges techniques, échantillons et sélection.",
+    "Vérification du fournisseur, des capacités, des équipements et de la gestion qualité.",
+    "Contrôles avant, pendant et après production, quantités, emballages et rapports. Ces contrôles ne remplacent pas les essais accrédités.",
+    "Comparaison, négociation, solutions alternatives, emballage et coûts logistiques. Les économies dépendent du projet.",
+    "Coordination des commandes, suivi de production, délais et communication.",
+    "Organisation des expéditions, regroupement et documents d’exportation.",
+    "Votre bureau d’achat en Chine sans créer votre propre équipe locale."
+  ],
+  "why": "Des achats plus clairs, du besoin à la livraison",
+  "benefits": [
+    "Sélection fiable",
+    "Solutions flexibles",
+    "Suivi qualité",
+    "Maîtrise des risques"
+  ],
+  "steps": [
+    "Définir le besoin",
+    "Rechercher les fournisseurs",
+    "Comparer et négocier",
+    "Vérifier et valider les échantillons",
+    "Confirmer et suivre la production",
+    "Inspecter",
+    "Coordonner la livraison",
+    "Assistance après-vente"
+  ],
+  "scope": "Vous ne trouvez pas votre produit ? Envoyez-nous vos besoins. Nous pouvons rechercher une large gamme de produits en Chine.",
+  "contact": "Parlez-nous de votre projet.",
+  "about": "ESPRITS TEC accompagne les PME internationales dans leurs achats en Chine, de la sélection des fournisseurs au suivi qualité et logistique.",
+  "seoTitle": "",
+  "seoDescription": "",
+  "keywords": [],
+  "privacyText": "Les demandes transitent par Cloudflare et notre prestataire de formulaires/e-mail (Formspree ou Resend) vers notre messagerie pour vous répondre. Elles ne sont ni publiées ni conservées dans GitHub. Turnstile traite des informations anti-abus. Les prestataires peuvent traiter messages et journaux selon leurs politiques. Envoyez les pièces jointes par e-mail. Pour accès, rectification ou suppression : info@espritstec.com.",
+  "serviceSeo": [
+    {
+      "title": "",
+      "description": "",
+      "keywords": []
+    },
+    {
+      "title": "",
+      "description": "",
+      "keywords": []
+    },
+    {
+      "title": "",
+      "description": "",
+      "keywords": []
+    },
+    {
+      "title": "",
+      "description": "",
+      "keywords": []
+    },
+    {
+      "title": "",
+      "description": "",
+      "keywords": []
+    },
+    {
+      "title": "",
+      "description": "",
+      "keywords": []
+    },
+    {
+      "title": "",
+      "description": "",
+      "keywords": []
+    }
+  ]
+}

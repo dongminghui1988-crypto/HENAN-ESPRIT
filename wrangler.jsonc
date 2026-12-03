@@ -1,0 +1,18 @@
+{
+  "name": "website",
+  "main": "worker/index.mjs",
+  "compatibility_date": "2026-12-03",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "not_found_handling": "404-page"
+  },
+  "vars": {
+    "SITE_ORIGIN": "https://www.espritstec.com",
+    "INQUIRY_TO": "info@espritstec.com",
+    "CMS_ADMIN_LOGINS": "dongminghui1988-crypto",
+    "GITHUB_REPO": "dongminghui1988-crypto/HENAN-ESPRIT",
+    "MAIL_PROVIDER": "formspree"
+  }
+}

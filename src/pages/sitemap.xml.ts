@@ -1,0 +1,3 @@
+import {languages,productsFor,postsFor} from '../content/library';
+import {routes} from '../content/routes';
+export function GET(){const urls=languages.flatMap(l=>[...routes,...productsFor(l).map(p=>'portfolio/'+p.slug),...postsFor(l).map(p=>'blog/'+p.frontmatter.slug)].map(p=>'https://www.espritstec.com/'+l+'/'+(p?p+'/':'')));return new Response('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+urls.map(u=>'<url><loc>'+u.replace(/&/g,'&amp;')+'</loc></url>').join('')+'</urlset>',{headers:{'Content-Type':'application/xml'}});}
