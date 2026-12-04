@@ -1,3 +1,6 @@
+import {authorize} from './cms-auth.js';
+import {adminAPI} from './cms-api.js';
+import {publicCMS,preview,applySettings} from './cms-public.js';
 const fields = {
   name: 'Full name',
   company: 'Company',
@@ -131,28 +134,61 @@ async function quote(request, env) {
     .map(([key, label]) => `${label}: ${data[key]}`);
   const text = [...details, `Services: ${body.services.join(', ')}`, `Language: ${body.locale}`].join('\n\n');
   const key = `quote-${body.requestId}`;
+  if(env.CMS_DB){
+    const payload=JSON.stringify({...data,services:body.services,locale:body.locale});
+    const old=await env.CMS_DB.prepare('SELECT payload,delivery FROM inquiries WHERE id=?').bind(body.requestId).first();
+    if(old&&old.payload!==payload)return response(409,'request_conflict');
+    if(old?.delivery==='sent')return response(200,'submitted');
+    const now=new Date().toISOString();
+    await env.CMS_DB.prepare('INSERT INTO inquiries(id,payload,created_at,updated_at) VALUES(?,?,?,?) ON CONFLICT(id) DO NOTHING').bind(body.requestId,payload,now,now).run();
+  }
   const notified = await sendEmail(env, {
     to: [env.INQUIRY_TO], reply_to: data.email, subject: 'ESPRITS TEC — Quote request', text,
   }, `${key}-owner`);
-  if (!notified) return response(502, 'delivery_failed');
+  if (!notified) {
+    if(env.CMS_DB)await env.CMS_DB.prepare("UPDATE inquiries SET delivery='owner_failed',updated_at=? WHERE id=?").bind(new Date().toISOString(),body.requestId).run();
+    return response(502, 'delivery_failed');
+  }
 
   const [subject, confirmation] = confirmations[body.locale];
   const confirmed = await sendEmail(env, {
     to: [data.email], reply_to: env.INQUIRY_TO, subject: `ESPRITS TEC — ${subject}`, text: confirmation,
   }, `${key}-customer`);
+  if(env.CMS_DB)await env.CMS_DB.prepare('UPDATE inquiries SET delivery=?,updated_at=? WHERE id=?').bind(confirmed?'sent':'confirmation_failed',new Date().toISOString(),body.requestId).run();
   return confirmed ? response(200, 'submitted') : response(502, 'delivery_failed');
 }
 
 export default {
   async fetch(request, env) {
-    const path = new URL(request.url).pathname;
-    if (path !== '/api/quote') {
-      return path.startsWith('/api/') ? response(404, 'not_found') : env.ASSETS.fetch(request);
-    }
+    const originalPath = new URL(request.url).pathname;
+    let path=originalPath;
+    try{for(let i=0;i<3;i++){const decoded=decodeURIComponent(path).replace(/\\/g,'/').replace(/\/+/g,'/');if(decoded===path)break;path=decoded;}}
+    catch{return response(400,'invalid_path');}
     try {
-      return await quote(request, env);
+      if(path==='/admin'||path.startsWith('/admin/')||path==='/api/admin'||path.startsWith('/api/admin/')){
+        if(path!==originalPath)return response(403,'noncanonical_admin_path');
+        if(path.startsWith('/api/admin'))return adminAPI(request,env);
+        const identity=await authorize(request,env);if(identity instanceof Response)return identity;
+        if(path==='/admin/preview')return preview(request,env);
+        if(path==='/admin')return Response.redirect('https://www.espritstec.com/admin/',301);
+        const asset=await env.ASSETS.fetch(request),headers=new Headers(asset.headers);
+        headers.set('Cache-Control','no-store');headers.set('X-Robots-Tag','noindex, nofollow');
+        headers.set('Content-Security-Policy',"default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'self'; frame-ancestors 'none'");
+        return new Response(asset.body,{status:asset.status,headers});
+      }
+      if(path==='/api/quote')return await quote(request,env);
+      if(path==='/api/catalog'&&request.method==='GET'){
+        const locale=new URL(request.url).searchParams.get('locale')||'en';
+        if(!/^(en|es|ru|ar|fr|pt|zh)$/.test(locale))return response(400,'invalid_locale');
+        if(!env.CMS_DB)return Response.json({items:[],active:false});
+        const {results}=await env.CMS_DB.prepare("SELECT slug,published FROM content WHERE kind='product' AND locale=? AND published IS NOT NULL AND deleted_at IS NULL ORDER BY sort_order LIMIT 500").bind(locale).all();
+        return Response.json({active:true,items:results.map(r=>({id:r.slug,title:JSON.parse(r.published).title}))},{headers:{'Cache-Control':'no-cache'}});
+      }
+      if(path.startsWith('/api/'))return response(404,'not_found');
+      const result=await publicCMS(request,env)||await env.ASSETS.fetch(request);
+      return await applySettings(request,env,result);
     } catch {
-      return response(503, 'quote_unavailable');
+      return response(503,path==='/api/quote'?'quote_unavailable':'service_unavailable');
     }
   },
 };

@@ -4,7 +4,7 @@ const root = new URL('../', import.meta.url);
 const output = new URL('dist/', root);
 const staticPaths = [
   '404.html', 'index.html', '_headers', '_redirects', '_astro', 'robots.txt',
-  'sitemap.xml', 'sourcing.svg', 'assets', 'ar', 'en', 'es', 'fr', 'pt', 'ru', 'zh',
+  'sitemap.xml', 'sourcing.svg', 'assets', 'admin', 'ar', 'en', 'es', 'fr', 'pt', 'ru', 'zh',
 ];
 
 await rm(output, { recursive: true, force: true });

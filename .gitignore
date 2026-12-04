@@ -3,3 +3,5 @@
 /.wrangler/
 .dev.vars*
 .env*
+/.local-config/
+/test-results/

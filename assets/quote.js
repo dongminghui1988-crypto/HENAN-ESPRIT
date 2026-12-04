@@ -6,6 +6,14 @@ const categorySelect=form.querySelector('[name="productCategory"]');
 const categoryId=new URLSearchParams(location.search).get('category');
 if(categorySelect){const option=[...categorySelect.options].find(o=>o.dataset.id===categoryId);if(option)categorySelect.value=option.value;const product=form.querySelector('[name="product"]');if(option&&!product.value)product.value=option.textContent;categorySelect.addEventListener('change',()=>{product.value=categorySelect.selectedOptions[0].textContent;});}
 let previousPayload;
+if(categorySelect)fetch('/api/catalog?locale='+encodeURIComponent(document.documentElement.lang)).then(r=>r.ok?r.json():{active:false}).then(({items,active})=>{
+  if(!active||!Array.isArray(items))return;
+  const previous=categorySelect.value;
+  categorySelect.replaceChildren(categorySelect.options[0]);
+  for(const item of items){const option=document.createElement('option');option.value=item.title;option.dataset.id=item.id;option.textContent=item.title;categorySelect.append(option);}
+  const selected=[...categorySelect.options].find(o=>o.dataset.id===categoryId||o.value===previous);
+  if(selected){categorySelect.value=selected.value;const product=form.querySelector('[name="product"]');if(!product.value)product.value=selected.textContent;}
+}).catch(()=>{});
 let requestId;
 
 for (const input of serviceInputs) {
