@@ -2,6 +2,9 @@ const form = document.querySelector('#inquiry');
 const status = document.querySelector('#quote-status');
 const button = form.querySelector('button[type="submit"]');
 const serviceInputs = [...form.querySelectorAll('[name="services"]')];
+const categorySelect=form.querySelector('[name="productCategory"]');
+const categoryId=new URLSearchParams(location.search).get('category');
+if(categorySelect){const option=[...categorySelect.options].find(o=>o.dataset.id===categoryId);if(option)categorySelect.value=option.value;const product=form.querySelector('[name="product"]');if(option&&!product.value)product.value=option.textContent;categorySelect.addEventListener('change',()=>{product.value=categorySelect.selectedOptions[0].textContent;});}
 let previousPayload;
 let requestId;
 
@@ -26,6 +29,7 @@ form.addEventListener('submit', async event => {
     consent: data.has('consent'),
     locale: document.documentElement.lang,
   };
+  if(categorySelect)payload.notes=('Product category: '+categorySelect.value+'\n\n'+(payload.notes||'')).slice(0,2500);
   const serialized = JSON.stringify(payload);
   if (serialized !== previousPayload) {
     requestId = crypto.randomUUID();
