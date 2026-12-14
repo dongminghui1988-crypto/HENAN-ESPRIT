@@ -145,7 +145,18 @@ async function quote(request, env) {
 
 export default {
   async fetch(request, env) {
-    const path = new URL(request.url).pathname;
+    const url = new URL(request.url);
+    const path = url.pathname;
+    // Canonicalize public navigation only; leave API and non-GET requests unchanged.
+    if ((request.method === 'GET' || request.method === 'HEAD') &&
+        (url.hostname === 'espritstec.com' || url.hostname === 'www.espritstec.com') &&
+        !/^\/(?:api|admin)(?:\/|$)/.test(path)) {
+      const target = new URL(url);
+      target.protocol = 'https:';
+      target.hostname = 'www.espritstec.com';
+      if (path === '/' || path === '/index.html') target.pathname = '/en/';
+      if (target.href !== url.href) return Response.redirect(target.href, 301);
+    }
     if (path !== '/api/quote') {
       return path.startsWith('/api/') ? response(404, 'not_found') : env.ASSETS.fetch(request);
     }
