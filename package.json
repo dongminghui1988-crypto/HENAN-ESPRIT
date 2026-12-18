@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/build.mjs"
+    "build": "node scripts/build.mjs",
+    "test:workspace": "npm run build && node --test tests/workspace.test.mjs"
   },
   "devDependencies": {
     "wrangler": "4.170.0"
