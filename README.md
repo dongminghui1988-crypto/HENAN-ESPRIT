@@ -19,3 +19,7 @@ The production branch contains the compiled site. The build stages its existing 
 4. Check the Cloudflare deployment log, then open both domains and submit a quote using a controlled customer inbox. Confirm receipt in both the business inbox and the customer inbox.
 
 The endpoint validates the submitted fields and consent, caps JSON bodies at 32 KiB, checks a honeypot, and applies the Workers Rate Limiting binding by client IP and customer email. The limiter is per Cloudflare location. Resend receives separate idempotency keys for the business notification and customer confirmation, so an unchanged retry from the same open form can recover from a partial send during Resend's idempotency window.
+
+## Personal business workspace
+
+The optional private workspace at `/workspace/` is disabled unless explicitly configured. See [中文工作台配置与操作手册](docs/WORKSPACE_CN.md). Run `npm run test:workspace` with Node 24.

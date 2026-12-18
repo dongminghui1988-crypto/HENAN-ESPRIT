@@ -1,3 +1,5 @@
+import { handleWorkspace } from './workspace.js';
+import { storeWebsiteInquiry, trackPage } from './workspace-data.js';
 const fields = {
   name: 'Full name',
   company: 'Company',
@@ -136,6 +138,9 @@ async function quote(request, env) {
   }, `${key}-owner`);
   if (!notified) return response(502, 'delivery_failed');
 
+  // Persist only validated, owner-notified submissions; keep the original email workflow operational.
+  try { await storeWebsiteInquiry(env, body, data); } catch { console.error('workspace inquiry persistence failed'); }
+
   const [subject, confirmation] = confirmations[body.locale];
   const confirmed = await sendEmail(env, {
     to: [data.email], reply_to: env.INQUIRY_TO, subject: `ESPRITS TEC — ${subject}`, text: confirmation,
@@ -144,9 +149,10 @@ async function quote(request, env) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     const path = url.pathname;
+    if (path === '/workspace' || path.startsWith('/workspace/')) return handleWorkspace(request, env);
     // Canonicalize public navigation only; leave API and non-GET requests unchanged.
     if ((request.method === 'GET' || request.method === 'HEAD') &&
         (url.hostname === 'espritstec.com' || url.hostname === 'www.espritstec.com') &&
@@ -158,7 +164,12 @@ export default {
       if (target.href !== url.href) return Response.redirect(target.href, 301);
     }
     if (path !== '/api/quote') {
-      return path.startsWith('/api/') ? response(404, 'not_found') : env.ASSETS.fetch(request);
+      if (path.startsWith('/api/')) return response(404, 'not_found');
+      const asset = await env.ASSETS.fetch(request);
+      if (ctx && env.WORKSPACE_ENABLED === 'true' && env.WORKSPACE_DB) {
+        ctx.waitUntil(trackPage(request, env, asset).catch(() => console.error('workspace analytics write failed')));
+      }
+      return asset;
     }
     try {
       return await quote(request, env);
